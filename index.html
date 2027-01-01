@@ -34,8 +34,9 @@ h2{font:700 clamp(28px,4vw,42px)/1.08 var(--d);letter-spacing:-.015em;margin:6px
 </head>
 <body>
 <div class="note">Concept design. Only the CWD 2026 content is real; everything else is sample text. Not an official university page. No logos or photographs.</div>
+<a class="cwdbar" href="https://esmaoguzhan.github.io/cwd2026/" target="_blank" rel="noopener"><b>CWD 2026</b><span>Climate Change and the Low-Carbon Energy Transition · interactive presentation</span><em>Open the project site ↗</em></a>
 <div class="util"><span>Platform utility links go here: University home · Registrar · Webmail · Library · Directory</span></div>
-<header class="bar"><div class="wrap"><a class="logo" href="#top"><i></i>Energy Research Hub</a>
+<header class="bar"><div class="wrap"><span class="lslot" title="Institute logo goes here">[logo]</span><a class="logo" href="#top"><i></i>Energy Research Hub</a>
 <nav aria-label="Main"><a href="#activities">Activities</a><a href="#news">News</a><a href="#library">Books and highlights</a><a href="#contact">Contact</a></nav></div></header>
 <main id="home">
 
@@ -62,8 +63,8 @@ h2{font:700 clamp(28px,4vw,42px)/1.08 var(--d);letter-spacing:-.015em;margin:6px
 <div class="eyebrow">Energy · Climate · Water · Nuclear safety</div>
 <h1>Research that moves with the climate</h1>
 <p>Events, teams and announcements in one place, with the CWD 2026 symposium in the spotlight.</p>
-<div class="btns"><a class="b1" href="#activities">Explore activities</a><a class="b2" href="#news">Latest news</a></div>
-<div class="stats"><div><b>CWD 2026</b><span>featured event</span></div><div><b>3</b><span>languages</span></div><div><b>4</b><span>research questions</span></div></div>
+<div class="btns"><a class="b1" href="https://esmaoguzhan.github.io/cwd2026/" target="_blank" rel="noopener">Open CWD 2026 project ↗</a><a class="b2" href="#activities">Explore activities</a><a class="b2" href="#news">Latest news</a></div>
+<aside class="cwdcard" aria-label="Featured project: CWD 2026"><small>Featured project</small><h2>CWD 2026</h2><p>Climate change, nuclear safety and water security. Tirana, 15 December 2026.</p><ol><li><b>Q1</b> Which hazards?</li><li><b>Q2</b> What damage?</li><li><b>Q3</b> How to prepare?</li><li><b>Q4</b> What is learned?</li></ol><a href="https://esmaoguzhan.github.io/cwd2026/" target="_blank" rel="noopener">Dive in ↗</a><a class="in" href="#conf-information">Event page inside this hub →</a></aside><div class="stats"><div><b>CWD 2026</b><span>featured event</span></div><div><b>3</b><span>languages</span></div><div><b>4</b><span>research questions</span></div></div>
 </div>
 </section>
 
@@ -143,6 +144,7 @@ h2{font:700 clamp(28px,4vw,42px)/1.08 var(--d);letter-spacing:-.015em;margin:6px
 footer{margin-top:84px;background:#121c26;color:#c9d6de;padding:30px 0;font:400 13.5px var(--m)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 </style>
+<section class="sec" id="partners"><div class="wrap"><div class="eyebrow">Partners and affiliations</div><h2>Logos sit here</h2><p class="lead">Empty slots: the institute adds its own logos when it hosts the page. None are used in this concept.</p><div class="lslots"><span>[logo]</span><span>[logo]</span><span>[logo]</span><span>[logo]</span><span>[logo]</span></div></div></section>
 <section class="sec" id="contact"><div class="wrap">
 <div class="eyebrow">Contact</div>
 <h2>Find us</h2>
@@ -322,5 +324,27 @@ else{var was=home.hidden;home.hidden=false;view.hidden=true;document.title='Ener
 addEventListener('hashchange',route);route();
 })();
 </script>
+<style id="cwd-add">
+.cwdbar{position:relative;z-index:30;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 18px;padding:11px 20px;background:#ffd28a;color:#1a1240;text-decoration:none;font:500 15px var(--d)}
+.cwdbar b{font:700 16px var(--d);letter-spacing:.04em}.cwdbar em{font-style:normal;font-weight:700;border-bottom:2px solid #1a1240}
+.cwdbar:hover{background:#ffe0a8}
+.lslot,.lslots span{display:inline-flex;align-items:center;justify-content:center;border:1.5px dashed rgba(160,215,235,.55);border-radius:10px;color:var(--muted);font:400 13px var(--m)}
+.lslot{width:54px;height:38px;margin-right:-10px}
+.lslots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.lslots span{height:84px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);column-gap:48px;align-items:start}
+.hero .wrap>*{grid-column:1}
+.hero .wrap>.cwdcard{grid-column:2;grid-row:1/7}
+.cwdcard{background:rgba(6,32,47,.62);border:1px solid rgba(160,215,235,.4);border-radius:22px;padding:26px 26px 22px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 30px 60px -34px #000}
+.cwdcard small{font:500 12px var(--m);letter-spacing:.1em;text-transform:uppercase;color:#ffd28a}
+.cwdcard h2{margin:6px 0 8px;font-size:clamp(34px,4vw,48px)}
+.cwdcard p{margin:0 0 14px;font-size:17px;color:#eaf4f8}
+.cwdcard ol{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.cwdcard li{display:flex;gap:12px;align-items:baseline;border-top:1px solid rgba(160,215,235,.25);padding-top:8px;font:500 16px var(--d)}
+.cwdcard li b{color:#ffd28a;font-family:var(--m);font-size:13px}
+.cwdcard a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;background:#ffd28a;color:#1a1240;font:700 16px var(--d);text-decoration:none}
+.cwdcard a.in{background:none;color:#eef8fb;min-height:40px;margin-top:6px;font-weight:500;border:1px solid rgba(160,215,235,.4)}
+.hero .stats{grid-column:1}
+@media (max-width:900px){.hero .wrap{display:block}.cwdcard{margin:26px 0 0}}
+</style>
 </body>
 </html>
